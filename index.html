@@ -622,7 +622,7 @@ Format exact (respecta STRICT regulile de mai sus):
   };
 
   const callAPI = async (daysChunk) => {
-    const WORKER_URL = window.ANTHROPIC_WORKER_URL || 'https://nutriweek.YOUR-SUBDOMAIN.workers.dev';
+    const WORKER_URL = window.ANTHROPIC_WORKER_URL || 'https://nutriweek.ruxandra-boghian.workers.dev';
     const resp = await fetch(WORKER_URL, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },  // cheia API e securizata in Cloudflare Worker
